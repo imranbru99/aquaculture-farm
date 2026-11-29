@@ -249,5 +249,7 @@ Staff: harvest and packing records."],
                 ]
             );
         }
+
+        $this->call(BusinessOpsSeeder::class);
     }
 }
